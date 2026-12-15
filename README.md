@@ -1,8 +1,5 @@
-# Laborator Cofetarie Rozmari — demo
+# Reusable demo template
 
-Romanian static demo website for Laborator Cofetarie Rozmari, Oradea, built for GitHub Pages.
+Placeholder repository for future website demos.
 
-- `index.html` is the complete demo site (photos inlined, stored in this repo).
-- Actual hours in the site: Tue–Fri 09:00–17:00, Sat 09:00–14:00, closed Sun–Mon.
-- GitHub Pages: Settings → Pages → Deploy from a branch → `main` / `/ (root)`.
-- Demo URL: https://draik95.github.io/rozmari-demo/
+Add a new `index.html` (and any assets) here when starting the next demo, then enable GitHub Pages under Settings → Pages if needed.
